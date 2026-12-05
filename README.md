@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="img/logo.png" width="96" alt="MazzaBIM">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/logo-dark.png">
+    <img src="img/logo-light.png" width="128" alt="MazzaBIM">
+  </picture>
 </p>
 
 <h1 align="center">MazzaBIM</h1>
