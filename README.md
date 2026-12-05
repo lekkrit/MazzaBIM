@@ -51,7 +51,7 @@
 
 <table>
 <tr><td width="56" align="center"><img src="img/icons/sectionbox.png" width="40" height="40"></td><td width="190"><b>3D-подрезка</b></td><td>3D-вид с подрезкой по выбранным элементам, в том числе из связи. Запас в мм или %, рамка вдоль трубы или стены</td></tr>
-<tr><td width="56" align="center"><img src="img/icons/mobileexport.png" width="40" height="40"></td><td width="190"><b>Модель в телефон</b></td><td>Планы, разрезы и 3D в одном HTML-файле: открывается в браузере телефона без программ и интернета</td></tr>
+<tr><td width="56" align="center"><img src="img/icons/mobileexport.png" width="40" height="40"></td><td width="190"><b>Модель в телефон</b></td><td>Планы, разрезы и 3D в одном HTML-файле с интерфейсом как в BIM-редакторе: открывается в браузере телефона без программ и интернета</td></tr>
 <tr><td width="56" align="center"><img src="img/icons/mobilemarkupsimport.png" width="40" height="40"></td><td width="190"><b>Пометки из телефона</b></td><td>Пометки, нарисованные пальцем на телефоне, возвращаются в проект линиями детализации на те же виды</td></tr>
 </table>
 
