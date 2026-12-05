@@ -35,6 +35,12 @@
 <tr><td width="56" align="center"><img src="img/icons/visualizationplus.png" width="40" height="40"></td><td width="190"><b>Визуализация+</b></td><td>То же окно на Unreal Engine: отражённый свет, трассировка лучей, качество до эпического</td></tr>
 </table>
 
+**Воздуховоды**
+
+<table>
+<tr><td width="56" align="center"><img src="img/icons/ductroute.png" width="40" height="40"></td><td width="190"><b>Трасса воздуховодов</b></td><td>Панель у меню правой кнопки: трасса стрелками, звенья по 1,25 м, нарезка, участок, отметка, соединения, заглушки</td></tr>
+</table>
+
 **Расчёты**
 
 <table>
