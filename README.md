@@ -34,7 +34,7 @@
 **Визуализация**
 
 <table>
-<tr><td width="56" align="center"><img src="img/icons/visualization.png" width="40" height="40"></td><td width="190"><b>Визуализация</b></td><td>Модель в отдельном окне: небо, тени, текстуры, облёт и прогулка, карта этажа, запись видео. Правки в Revit видны сразу</td></tr>
+<tr><td width="56" align="center"><img src="img/icons/visualization.png" width="40" height="40"></td><td width="190"><b>Визуализация</b></td><td>Модель в отдельном окне: небо, тени, текстуры, облёт и ходьба по полу, карта этажа, запись видео. Правки в Revit видны сразу</td></tr>
 <tr><td width="56" align="center"><img src="img/icons/visualizationplus.png" width="40" height="40"></td><td width="190"><b>Визуализация+</b></td><td>То же окно на Unreal Engine: отражённый свет, трассировка лучей, качество до эпического</td></tr>
 </table>
 
