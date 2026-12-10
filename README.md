@@ -34,7 +34,7 @@
 **Визуализация**
 
 <table>
-<tr><td width="56" align="center"><img src="img/icons/visualization.png" width="40" height="40"></td><td width="190"><b>Визуализация</b></td><td>Модель в отдельном окне: небо, тени, облёт и ходьба, рентген сквозь стены с цветом систем и потоком воздуха, карта, запись видео. Правки в Revit видны сразу</td></tr>
+<tr><td width="56" align="center"><img src="img/icons/visualization.png" width="40" height="40"></td><td width="190"><b>Визуализация</b></td><td>Модель в отдельном окне: небо, тени, облёт и ходьба, рентген сквозь стены с цветом систем, потоком и скоростью воздуха, карта, запись видео. Правки в Revit видны сразу</td></tr>
 <tr><td width="56" align="center"><img src="img/icons/visualizationplus.png" width="40" height="40"></td><td width="190"><b>Визуализация+</b></td><td>То же окно на Unreal Engine: отражённый свет, трассировка лучей, качество до эпического</td></tr>
 </table>
 
@@ -42,6 +42,7 @@
 
 <table>
 <tr><td width="56" align="center"><img src="img/icons/ductroute.png" width="40" height="40"></td><td width="190"><b>Трасса воздуховодов</b></td><td>Панель у меню правой кнопки: трасса стрелками, звенья по 1,25 м, нарезка, участок, отметка, соединения, заглушки</td></tr>
+<tr><td width="56" align="center"><img src="img/icons/ductarea.png" width="40" height="40"></td><td width="190"><b>Площадь воздуховодов</b></td><td>Длина и площадь металла воздуховодов и фитингов с запасом — в параметры элементов и в Excel для заказа на заводе</td></tr>
 </table>
 
 **Расчёты**
