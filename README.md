@@ -45,6 +45,12 @@
 <tr><td width="56" align="center"><img src="img/icons/ductarea.png" width="40" height="40"></td><td width="190"><b>Площадь воздуховодов</b></td><td>Длина и площадь металла воздуховодов и фитингов с запасом — в параметры элементов и в Excel для заказа на заводе</td></tr>
 </table>
 
+**Трубы**
+
+<table>
+<tr><td width="56" align="center"><img src="img/icons/piperoute.png" width="40" height="40"></td><td width="190"><b>Трасса труб</b></td><td>Панель у меню правой кнопки: трасса стрелками, уклон, пара фреона и рефнеты по правилу 1 м, участок, отметка, соединения, заглушки</td></tr>
+</table>
+
 **Расчёты**
 
 <table>
