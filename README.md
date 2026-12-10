@@ -43,6 +43,7 @@
 <table>
 <tr><td width="56" align="center"><img src="img/icons/ductroute.png" width="40" height="40"></td><td width="190"><b>Трасса воздуховодов</b></td><td>Панель у меню правой кнопки: трасса стрелками, звенья по 1,25 м, нарезка, участок, отметка, соединения, заглушки</td></tr>
 <tr><td width="56" align="center"><img src="img/icons/ductarea.png" width="40" height="40"></td><td width="190"><b>Площадь воздуховодов</b></td><td>Длина и площадь металла воздуховодов и фитингов с запасом — в параметры элементов и в Excel для заказа на заводе</td></tr>
+<tr><td width="56" align="center"><img src="img/icons/airvelocity.png" width="40" height="40"></td><td width="190"><b>Проверка скоростей</b></td><td>Список воздуховодов, фитингов и арматуры, где скорость воздуха выше предела: щелчок выделяет элемент, подсветка на виде красным и жёлтым</td></tr>
 </table>
 
 **Трубы**
